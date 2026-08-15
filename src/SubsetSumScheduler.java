@@ -109,7 +109,6 @@ public class SubsetSumScheduler extends JFrame {
                         i + 1, i + 1, q[i], i + 1, x[i]));
             }
             txtOutput.setText(sb.toString());
-
         } catch (Exception ex) {
             JOptionPane.showMessageDialog(this, "Error processing inputs. Please verify parameters.",
                     "Execution Fault", JOptionPane.ERROR_MESSAGE);
